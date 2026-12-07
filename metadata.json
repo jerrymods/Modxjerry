@@ -1,0 +1,6 @@
+{
+  "name": "Jerry ModX — License Key Management System",
+  "description": "Multi-panel license key management system with HWID protection, reseller portal, Sketchware Android integration, and hosted WebView resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
